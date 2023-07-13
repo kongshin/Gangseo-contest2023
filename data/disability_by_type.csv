@@ -1,0 +1,121 @@
+district,sex,type,people
+Yeomchang-dong,Male,Physical,259
+Yeomchang-dong,Male,Brain lesion,56
+Yeomchang-dong,Male,Visual,69
+Yeomchang-dong,Female,Physical,173
+Yeomchang-dong,Female,Brain lesion,47
+Yeomchang-dong,Female,Visual,41
+Deungchon 1-dong,Male,Physical,167
+Deungchon 1-dong,Male,Brain lesion,31
+Deungchon 1-dong,Male,Visual,48
+Deungchon 1-dong,Female,Physical,144
+Deungchon 1-dong,Female,Brain lesion,32
+Deungchon 1-dong,Female,Visual,29
+Deungchon 2-dong,Male,Physical,181
+Deungchon 2-dong,Male,Brain lesion,48
+Deungchon 2-dong,Male,Visual,32
+Deungchon 2-dong,Female,Physical,125
+Deungchon 2-dong,Female,Brain lesion,32
+Deungchon 2-dong,Female,Visual,22
+Deungchon 3-dong,Male,Physical,810
+Deungchon 3-dong,Male,Brain lesion,262
+Deungchon 3-dong,Male,Visual,202
+Deungchon 3-dong,Female,Physical,616
+Deungchon 3-dong,Female,Brain lesion,162
+Deungchon 3-dong,Female,Visual,151
+Hwagok Bon-dong,Male,Physical,343
+Hwagok Bon-dong,Male,Brain lesion,84
+Hwagok Bon-dong,Male,Visual,98
+Hwagok Bon-dong,Female,Physical,247
+Hwagok Bon-dong,Female,Brain lesion,51
+Hwagok Bon-dong,Female,Visual,54
+Hwagok 2-dong,Male,Physical,193
+Hwagok 2-dong,Male,Brain lesion,47
+Hwagok 2-dong,Male,Visual,58
+Hwagok 2-dong,Female,Physical,132
+Hwagok 2-dong,Female,Brain lesion,18
+Hwagok 2-dong,Female,Visual,22
+Hwagok 3-dong,Male,Physical,174
+Hwagok 3-dong,Male,Brain lesion,51
+Hwagok 3-dong,Male,Visual,52
+Hwagok 3-dong,Female,Physical,145
+Hwagok 3-dong,Female,Brain lesion,43
+Hwagok 3-dong,Female,Visual,43
+Hwagok 4-dong,Male,Physical,255
+Hwagok 4-dong,Male,Brain lesion,57
+Hwagok 4-dong,Male,Visual,64
+Hwagok 4-dong,Female,Physical,190
+Hwagok 4-dong,Female,Brain lesion,38
+Hwagok 4-dong,Female,Visual,35
+Hwagok 6-dong,Male,Physical,229
+Hwagok 6-dong,Male,Brain lesion,46
+Hwagok 6-dong,Male,Visual,68
+Hwagok 6-dong,Female,Physical,167
+Hwagok 6-dong,Female,Brain lesion,34
+Hwagok 6-dong,Female,Visual,38
+Hwagok 8-dong,Male,Physical,238
+Hwagok 8-dong,Male,Brain lesion,53
+Hwagok 8-dong,Male,Visual,71
+Hwagok 8-dong,Female,Physical,208
+Hwagok 8-dong,Female,Brain lesion,45
+Hwagok 8-dong,Female,Visual,47
+Gayang 1-dong,Male,Physical,219
+Gayang 1-dong,Male,Brain lesion,43
+Gayang 1-dong,Male,Visual,54
+Gayang 1-dong,Female,Physical,152
+Gayang 1-dong,Female,Brain lesion,27
+Gayang 1-dong,Female,Visual,29
+Gayang 2-dong,Male,Physical,542
+Gayang 2-dong,Male,Brain lesion,186
+Gayang 2-dong,Male,Visual,110
+Gayang 2-dong,Female,Physical,362
+Gayang 2-dong,Female,Brain lesion,89
+Gayang 2-dong,Female,Visual,79
+Gayang 3-dong,Male,Physical,354
+Gayang 3-dong,Male,Brain lesion,91
+Gayang 3-dong,Male,Visual,85
+Gayang 3-dong,Female,Physical,292
+Gayang 3-dong,Female,Brain lesion,70
+Gayang 3-dong,Female,Visual,63
+Balsan 1-dong,Male,Physical,404
+Balsan 1-dong,Male,Brain lesion,89
+Balsan 1-dong,Male,Visual,90
+Balsan 1-dong,Female,Physical,291
+Balsan 1-dong,Female,Brain lesion,56
+Balsan 1-dong,Female,Visual,61
+Gonghang-dong,Male,Physical,342
+Gonghang-dong,Male,Brain lesion,74
+Gonghang-dong,Male,Visual,81
+Gonghang-dong,Female,Physical,219
+Gonghang-dong,Female,Brain lesion,54
+Gonghang-dong,Female,Visual,46
+Banghwa 1-dong,Male,Physical,465
+Banghwa 1-dong,Male,Brain lesion,93
+Banghwa 1-dong,Male,Visual,111
+Banghwa 1-dong,Female,Physical,317
+Banghwa 1-dong,Female,Brain lesion,69
+Banghwa 1-dong,Female,Visual,71
+Banghwa 2-dong,Male,Physical,400
+Banghwa 2-dong,Male,Brain lesion,98
+Banghwa 2-dong,Male,Visual,87
+Banghwa 2-dong,Female,Physical,273
+Banghwa 2-dong,Female,Brain lesion,66
+Banghwa 2-dong,Female,Visual,52
+Banghwa 3-dong,Male,Physical,473
+Banghwa 3-dong,Male,Brain lesion,129
+Banghwa 3-dong,Male,Visual,96
+Banghwa 3-dong,Female,Physical,396
+Banghwa 3-dong,Female,Brain lesion,76
+Banghwa 3-dong,Female,Visual,78
+Hwagok 1-dong,Male,Physical,546
+Hwagok 1-dong,Male,Brain lesion,119
+Hwagok 1-dong,Male,Visual,152
+Hwagok 1-dong,Female,Physical,370
+Hwagok 1-dong,Female,Brain lesion,73
+Hwagok 1-dong,Female,Visual,97
+Ujangsan-dong,Male,Physical,305
+Ujangsan-dong,Male,Brain lesion,67
+Ujangsan-dong,Male,Visual,81
+Ujangsan-dong,Female,Physical,203
+Ujangsan-dong,Female,Brain lesion,51
+Ujangsan-dong,Female,Visual,60

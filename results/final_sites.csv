@@ -1,0 +1,6 @@
+cluster,store_id,brand,name,cell_id,score,lon,lat,entrance,ramp,call_bell,kiosk
+1,146,GS25,Banghwa Haengbok,220,1.9852,126.8134,37.5709,Movable metal steps,yes,yes,no
+2,231,GS25,Gangseo Hanbit,281,1.8555,126.8233,37.5685,Wooden step,yes,yes,no
+3,271,CU,Deungchon 5-danji,398,2.1298,126.8433,37.5625,Movable metal steps,yes,yes,yes
+4,300,CU,Hwagok Ildeung,384,1.8481,126.8418,37.5431,Movable metal steps,yes,yes,yes
+5,192,CU,Hwagok Samsung,465,1.893,126.8532,37.5293,Movable metal steps,yes,yes,no

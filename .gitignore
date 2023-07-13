@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.db
+
+# Source files with staff names and phone numbers
+data/raw/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out

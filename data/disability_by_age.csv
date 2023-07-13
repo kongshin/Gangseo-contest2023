@@ -1,0 +1,181 @@
+district,age_group,people
+Yeomchang-dong,0-9,32
+Yeomchang-dong,10-19,48
+Yeomchang-dong,20-29,44
+Yeomchang-dong,30-39,59
+Yeomchang-dong,40-49,99
+Yeomchang-dong,50-59,128
+Yeomchang-dong,60-69,227
+Yeomchang-dong,70-79,232
+Yeomchang-dong,80+,178
+Deungchon 1-dong,0-9,9
+Deungchon 1-dong,10-19,15
+Deungchon 1-dong,20-29,38
+Deungchon 1-dong,30-39,54
+Deungchon 1-dong,40-49,63
+Deungchon 1-dong,50-59,84
+Deungchon 1-dong,60-69,162
+Deungchon 1-dong,70-79,136
+Deungchon 1-dong,80+,183
+Deungchon 2-dong,0-9,11
+Deungchon 2-dong,10-19,15
+Deungchon 2-dong,20-29,23
+Deungchon 2-dong,30-39,40
+Deungchon 2-dong,40-49,57
+Deungchon 2-dong,50-59,98
+Deungchon 2-dong,60-69,170
+Deungchon 2-dong,70-79,163
+Deungchon 2-dong,80+,133
+Deungchon 3-dong,0-9,11
+Deungchon 3-dong,10-19,30
+Deungchon 3-dong,20-29,111
+Deungchon 3-dong,30-39,141
+Deungchon 3-dong,40-49,247
+Deungchon 3-dong,50-59,757
+Deungchon 3-dong,60-69,1151
+Deungchon 3-dong,70-79,726
+Deungchon 3-dong,80+,540
+Hwagok Bon-dong,0-9,18
+Hwagok Bon-dong,10-19,35
+Hwagok Bon-dong,20-29,54
+Hwagok Bon-dong,30-39,93
+Hwagok Bon-dong,40-49,151
+Hwagok Bon-dong,50-59,231
+Hwagok Bon-dong,60-69,351
+Hwagok Bon-dong,70-79,288
+Hwagok Bon-dong,80+,181
+Hwagok 2-dong,0-9,16
+Hwagok 2-dong,10-19,15
+Hwagok 2-dong,20-29,31
+Hwagok 2-dong,30-39,38
+Hwagok 2-dong,40-49,75
+Hwagok 2-dong,50-59,137
+Hwagok 2-dong,60-69,178
+Hwagok 2-dong,70-79,174
+Hwagok 2-dong,80+,91
+Hwagok 3-dong,0-9,5
+Hwagok 3-dong,10-19,14
+Hwagok 3-dong,20-29,27
+Hwagok 3-dong,30-39,41
+Hwagok 3-dong,40-49,63
+Hwagok 3-dong,50-59,106
+Hwagok 3-dong,60-69,217
+Hwagok 3-dong,70-79,213
+Hwagok 3-dong,80+,134
+Hwagok 4-dong,0-9,13
+Hwagok 4-dong,10-19,15
+Hwagok 4-dong,20-29,33
+Hwagok 4-dong,30-39,50
+Hwagok 4-dong,40-49,96
+Hwagok 4-dong,50-59,177
+Hwagok 4-dong,60-69,247
+Hwagok 4-dong,70-79,217
+Hwagok 4-dong,80+,151
+Hwagok 6-dong,0-9,11
+Hwagok 6-dong,10-19,20
+Hwagok 6-dong,20-29,57
+Hwagok 6-dong,30-39,69
+Hwagok 6-dong,40-49,110
+Hwagok 6-dong,50-59,151
+Hwagok 6-dong,60-69,240
+Hwagok 6-dong,70-79,193
+Hwagok 6-dong,80+,118
+Hwagok 8-dong,0-9,12
+Hwagok 8-dong,10-19,21
+Hwagok 8-dong,20-29,43
+Hwagok 8-dong,30-39,47
+Hwagok 8-dong,40-49,84
+Hwagok 8-dong,50-59,149
+Hwagok 8-dong,60-69,255
+Hwagok 8-dong,70-79,271
+Hwagok 8-dong,80+,158
+Gayang 1-dong,0-9,13
+Gayang 1-dong,10-19,23
+Gayang 1-dong,20-29,42
+Gayang 1-dong,30-39,75
+Gayang 1-dong,40-49,88
+Gayang 1-dong,50-59,110
+Gayang 1-dong,60-69,194
+Gayang 1-dong,70-79,132
+Gayang 1-dong,80+,119
+Gayang 2-dong,0-9,7
+Gayang 2-dong,10-19,20
+Gayang 2-dong,20-29,61
+Gayang 2-dong,30-39,79
+Gayang 2-dong,40-49,141
+Gayang 2-dong,50-59,442
+Gayang 2-dong,60-69,894
+Gayang 2-dong,70-79,458
+Gayang 2-dong,80+,314
+Gayang 3-dong,0-9,2
+Gayang 3-dong,10-19,14
+Gayang 3-dong,20-29,35
+Gayang 3-dong,30-39,60
+Gayang 3-dong,40-49,115
+Gayang 3-dong,50-59,279
+Gayang 3-dong,60-69,511
+Gayang 3-dong,70-79,392
+Gayang 3-dong,80+,252
+Balsan 1-dong,0-9,26
+Balsan 1-dong,10-19,43
+Balsan 1-dong,20-29,49
+Balsan 1-dong,30-39,73
+Balsan 1-dong,40-49,121
+Balsan 1-dong,50-59,265
+Balsan 1-dong,60-69,367
+Balsan 1-dong,70-79,319
+Balsan 1-dong,80+,227
+Gonghang-dong,0-9,28
+Gonghang-dong,10-19,24
+Gonghang-dong,20-29,50
+Gonghang-dong,30-39,83
+Gonghang-dong,40-49,131
+Gonghang-dong,50-59,219
+Gonghang-dong,60-69,336
+Gonghang-dong,70-79,263
+Gonghang-dong,80+,181
+Banghwa 1-dong,0-9,28
+Banghwa 1-dong,10-19,52
+Banghwa 1-dong,20-29,53
+Banghwa 1-dong,30-39,86
+Banghwa 1-dong,40-49,160
+Banghwa 1-dong,50-59,257
+Banghwa 1-dong,60-69,424
+Banghwa 1-dong,70-79,412
+Banghwa 1-dong,80+,283
+Banghwa 2-dong,0-9,9
+Banghwa 2-dong,10-19,15
+Banghwa 2-dong,20-29,54
+Banghwa 2-dong,30-39,80
+Banghwa 2-dong,40-49,132
+Banghwa 2-dong,50-59,250
+Banghwa 2-dong,60-69,426
+Banghwa 2-dong,70-79,364
+Banghwa 2-dong,80+,275
+Banghwa 3-dong,0-9,8
+Banghwa 3-dong,10-19,21
+Banghwa 3-dong,20-29,42
+Banghwa 3-dong,30-39,69
+Banghwa 3-dong,40-49,139
+Banghwa 3-dong,50-59,305
+Banghwa 3-dong,60-69,591
+Banghwa 3-dong,70-79,469
+Banghwa 3-dong,80+,347
+Hwagok 1-dong,0-9,25
+Hwagok 1-dong,10-19,22
+Hwagok 1-dong,20-29,82
+Hwagok 1-dong,30-39,118
+Hwagok 1-dong,40-49,187
+Hwagok 1-dong,50-59,345
+Hwagok 1-dong,60-69,532
+Hwagok 1-dong,70-79,483
+Hwagok 1-dong,80+,276
+Ujangsan-dong,0-9,25
+Ujangsan-dong,10-19,36
+Ujangsan-dong,20-29,64
+Ujangsan-dong,30-39,71
+Ujangsan-dong,40-49,127
+Ujangsan-dong,50-59,174
+Ujangsan-dong,60-69,288
+Ujangsan-dong,70-79,283
+Ujangsan-dong,80+,180

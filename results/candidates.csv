@@ -1,0 +1,25 @@
+cluster,store_id,brand,name,cell_id,score,lon,lat
+1,151,CU,Banghwa Haengun,219,3.5317,126.8139,37.5745
+1,67,GS25,Banghwa 5-danji,218,2.3067,126.8123,37.5762
+1,92,CU,Banghwa Happy,220,1.9852,126.8137,37.5716
+1,146,GS25,Banghwa Haengbok,220,1.9852,126.8134,37.5709
+2,189,GS25,Magok 12-danji,284,1.9659,126.8225,37.5593
+2,194,CU,Magok Hansol,281,1.8555,126.8233,37.5696
+2,231,GS25,Gangseo Hanbit,281,1.8555,126.8233,37.5685
+3,17,Ministop,Gayang Daegyo,453,3.4375,126.8546,37.5609
+3,240,GS25,Gangseo Travel,435,2.375,126.8525,37.5638
+3,7,CU,Ujangsan Station,357,2.1298,126.8386,37.5596
+3,52,7-Eleven,Gangseo Deungmaru,454,2.1298,126.8539,37.5583
+3,182,7-Eleven,Deungchon Star,454,2.1298,126.8545,37.5593
+3,270,CU,Balsan Yeollin,357,2.1298,126.8379,37.5603
+3,305,Ministop,Deungchon Cheongnim,454,2.1298,126.8561,37.5575
+3,313,7-Eleven,Gangseo Hwagok-ro,454,2.1298,126.8532,37.5575
+3,317,GS25,Balsan Energy,357,2.1298,126.8389,37.5596
+3,271,CU,Deungchon 5-danji,398,2.1298,126.8433,37.5625
+3,124,CU,Ujangsan Hillstate,358,2.1173,126.8388,37.5578
+3,126,CU,Deungchon 3-danji,378,1.9923,126.8414,37.5616
+3,260,CU,Deungchon Oneroom,470,1.912,126.8589,37.5576
+4,142,GS25,Hwagok Haengun,363,1.8621,126.8372,37.545
+4,9,7-Eleven,Hwagok Ujangsansup,384,1.8481,126.8405,37.5445
+4,300,CU,Hwagok Ildeung,384,1.8481,126.8418,37.5431
+5,192,CU,Hwagok Samsung,465,1.893,126.8532,37.5293

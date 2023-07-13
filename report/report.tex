@@ -1,0 +1,154 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx,booktabs,xcolor,caption,enumitem,amsmath}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\definecolor{teal}{HTML}{0B6E75}
+\definecolor{mist}{HTML}{EEF4F4}
+\definecolor{ink}{HTML}{1B2A38}
+\definecolor{accent}{HTML}{E4572E}
+\color{ink}
+\captionsetup{font=small,labelfont={bf},justification=raggedright,singlelinecheck=false}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=1.3em}
+\graphicspath{{../assets/}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-2.2ex \@plus -.5ex}{0.9ex}{\large\bfseries\color{teal}}}
+\makeatother
+\newcommand{\fact}[2]{\begin{minipage}[t]{0.185\linewidth}\centering{\LARGE\bfseries\color{teal}#1}\\[3pt]{\footnotesize #2}\end{minipage}}
+\hypersetup{pdftitle={Site Selection for Accessible Convenience Stores in Gangseo-gu, Seoul},pdfauthor={Kyungjin Shin}}
+
+\begin{document}
+\noindent\colorbox{teal}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep}\vspace{12pt}\hspace{10pt}\begin{minipage}{0.94\linewidth}\raggedright\color{white}
+{\LARGE\bfseries Site Selection for Accessible Convenience Stores in Gangseo-gu, Seoul\par}\vspace{7pt}
+{Kyungjin Shin \quad$\cdot$\quad 2023 Gangseo-gu Big Data Contest}
+\end{minipage}\vspace{12pt}\end{minipage}}
+
+\vspace{2pt}
+Which convenience stores in Gangseo-gu should get a ramp first? I divided the district into cells of 300\,m $\times$ 300\,m and scored every cell by bus stops, subway access, wheelchair chargers, welfare facilities and the share of disabled residents. The best cells contain 24 stores with a step at the entrance. From these I recommend five, one in each part of the district.
+
+\noindent\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep}\vspace{9pt}\centering
+\fact{333}{stores of the five\\large chains}\hfill
+\fact{55\%}{of 238 checked entrances\\have a step (132)}\hfill
+\fact{536}{grid cells\\scored}\hfill
+\fact{24}{candidate stores in\\16 of the 40 best cells}\hfill
+\fact{5}{stores\\recommended}
+\vspace{9pt}\end{minipage}}
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{steps.png}
+\caption{The analysis in four steps. Map 1 shows the published store positions, maps 3 and 4 the geocoded ones.}
+\end{figure}
+
+\section{Background}
+\begin{itemize}
+\item \textbf{Residents.} Gangseo-gu had the largest disabled population of all districts in Seoul in 2021, with physical disability as the most common type. Its older population is the second largest and grew by 15{,}000 people in five years.
+\item \textbf{Barriers.} In the 2020 national survey of disabled persons, 40.8\% of respondents named the lack of accessible facilities as the main difficulty when going out.
+\item \textbf{Why convenience stores.} They are open around the clock and sell most daily necessities, so a step at the door matters. In 2022 a Korean court ruled that their entrances have to be improved for wheelchair users, for example with ramps.
+\end{itemize}
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{demographics.png}
+\caption{Registered disabled residents by age, and residents with a physical, brain or visual disability as a share of the population. The share ranges from 1.5\% in Yeomchang-dong and Gayang 1-dong to 9.7\% in Gayang 2-dong.}
+\end{figure}
+
+\section{Data}
+\begin{table}[h]
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Data & Records used & Source \\
+\midrule
+Convenience stores & 333 & Public Data Portal \\
+Entrance check (step or stairs) & 238 checked, 132 with a step & Street view \\
+District boundaries & 20 & National Spatial Data Infrastructure Portal \\
+Bus stops, subway stations & in and around the district & Seoul Open Data Plaza \\
+Population, disabled residents & 20 districts & Seoul Open Data Plaza \\
+Welfare facilities, protection zones & 71 & Seoul and Gangseo-gu open data \\
+Fast chargers for electric wheelchairs & in and around the district & Gangseo-gu open data \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The store file covers CU, GS25, 7-Eleven, emart24 and Ministop. I unified the spelling, looked up missing branch names by address and removed closed and duplicate entries. For 95 stores, street view did not show the entrance.
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{density.png}
+\caption{Where stores, bus stops and welfare facilities concentrate (kernel density, darker means denser, each map scaled to its own maximum), and the areas within 300\,m and 500\,m of a subway station.}
+\end{figure}
+
+Welfare facilities cluster in Gayang 2-dong and in Deungchon 1- and 2-dong. Subway stations are spread evenly except around the district office.
+
+\section{Method}
+\textbf{Counts.} For bus stops, chargers and welfare facilities, the score of a cell is its count $x$ after min--max scaling, $s = (x - x_{\min})/(x_{\max} - x_{\min})$. The lowest count is always 0, the highest are 16, 2 and 5.
+
+\textbf{Residents.} A cell receives the share of disabled residents of its district divided by the highest share (0.097). A cell on a border takes the higher of the neighbouring values.
+
+\textbf{Subway.} Most cells contain no station, so a count would favour a few cells too strongly. A cell scores 1 if it reaches within 300\,m of a station and 0.5 within 500\,m. The distances are short because the target group moves slowly.
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{criteria.png}
+\caption{Score of every cell on the five criteria. They are added with equal weight.}
+\end{figure}
+
+\textbf{Candidates and areas.} I took the 40 cells with the highest total and kept the stores with a step. Stores with identical coordinates count once. K-means then groups the candidates into five areas, so that the support is spread over the district.
+
+\textbf{Final choice.} In each area I asked three questions. Is the entrance hard to use today? Is the shop large enough for an electric wheelchair? Does the building allow the change?
+
+\section{Results}
+The total score ranges from 0.155 to 3.532. Sixteen of the 40 best cells contain a store with a step, 24 stores in total. The five areas hold 4, 3, 13, 3 and 1 of them.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.93\linewidth]{result_map.png}
+\caption{Total score, the 40 best cells, the 24 candidates by area and the five recommended stores.}
+\end{figure}
+
+\begin{figure}[h]
+\includegraphics[width=\linewidth]{sites.png}
+\caption{Surroundings of the recommended stores (1.2\,km $\times$ 1.2\,km), what can be installed there, and the entrance today.}
+\end{figure}
+
+\begin{itemize}
+\item \textbf{Ramp.} Four stores have movable metal steps that a ramp can replace. At GS25 Gangseo Hanbit the wooden step has to be removed first.
+\item \textbf{Call bell.} Customers ring from outside and the staff bring the goods to the door. All five stores have room for one.
+\item \textbf{Kiosk.} Customers order and pay outside, on a screen at wheelchair height. Only CU Deungchon 5-danji and CU Hwagok Ildeung have an entrance that is wide enough.
+\end{itemize}
+
+\clearpage
+\section{Cost}
+\begin{table}[h]
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Item & Price (KRW) & Number & Total (KRW) \\
+\midrule
+Movable metal ramp, 1.5\,m & 225{,}000 & 5 & 1{,}125{,}000 \\
+Call bell & 80{,}000 & 5 & 400{,}000 \\
+Barrier-free kiosk & 20{,}000{,}000 & 2 & 40{,}000{,}000 \\
+\midrule
+\textbf{Total, without construction work} & & & \textbf{41{,}525{,}000} \\
+\bottomrule
+\end{tabular}
+\caption{Estimated cost at average prices.}
+\end{table}
+
+In 2023 the district had a budget of 176.4 million KRW for accessible facilities and mobility, of which 165.3 million was still unspent at the time of the analysis. The kiosks make up almost all of the cost. A standard kiosk costs about 9 million KRW, so the choice of model decides how many stores can be supported.
+
+\section{Use}
+The same scoring works for other places that people need every day, such as restaurants, supermarkets or pharmacies. Only the list of places and the entrance check have to be replaced.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Weights.} The criteria count equally. A survey among residents could replace this assumption.
+\item \textbf{Entrance check.} It relies on street view, which may be out of date and did not show every entrance.
+\end{itemize}
+
+\section*{Sources}
+{\small Public Data Portal (data.go.kr), Seoul Open Data Plaza (data.seoul.go.kr), Gangseo-gu Open Data, National Spatial Data Infrastructure Portal. KOSIS, survey of disabled persons 2020. Seoul Shinmun, 27 April 2022, on ramps at small restaurants and convenience stores. Gangseo-gu (2023), annual plan of the 5th community social security plan.
+
+Code and data: \url{https://github.com/kongshin/Gangseo-contest2023}}
+\end{document}

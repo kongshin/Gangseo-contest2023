@@ -1,0 +1,23 @@
+{
+  "comment": "The public source files use Korean headers and values. This file maps them to the English names used in the code.",
+  "store": {"name": "상호명", "branch": "지점명", "lon": "경도", "lat": "위도"},
+  "bus": {"lon": "X좌표", "lat": "Y좌표"},
+  "station": {"lon": "위도", "lat": "경도"},
+  "point": {"lon": "경도", "lat": "위도"},
+  "brands": {"CU": "CU", "세븐일레븐": "7-Eleven", "GS25": "GS25", "지에스25": "GS25", "이마트24": "emart24", "미니스톱": "Ministop"},
+  "disability_type": {"지체": "Physical", "뇌병변": "Brain lesion", "시각": "Visual"},
+  "sex": {"남자": "Male", "여자": "Female"},
+  "districts": {
+    "염창동": "Yeomchang-dong", "등촌1동": "Deungchon 1-dong", "등촌2동": "Deungchon 2-dong", "등촌3동": "Deungchon 3-dong",
+    "화곡본동": "Hwagok Bon-dong", "화곡1동": "Hwagok 1-dong", "화곡2동": "Hwagok 2-dong", "화곡3동": "Hwagok 3-dong",
+    "화곡4동": "Hwagok 4-dong", "화곡6동": "Hwagok 6-dong", "화곡8동": "Hwagok 8-dong", "우장산동": "Ujangsan-dong",
+    "가양1동": "Gayang 1-dong", "가양2동": "Gayang 2-dong", "가양3동": "Gayang 3-dong", "발산1동": "Balsan 1-dong",
+    "공항동": "Gonghang-dong", "방화1동": "Banghwa 1-dong", "방화2동": "Banghwa 2-dong", "방화3동": "Banghwa 3-dong"
+  },
+  "manual_fixes": {
+    "comment": "Row numbers of the store file. Stores without a branch name were looked up on a map by address.",
+    "branch_names": {"17": "방화또오기점", "41": "화곡풀향기점", "66": "가양프라자점", "82": "화곡달빛점", "89": "발산1단지점", "101": "뉴마곡14단지점", "176": "염창세빛점", "199": "등촌캐빈점", "312": "마곡골든점", "324": "방화샤르망점", "382": "화곡대원점"},
+    "closed": [26, 100, 146, 184, 196, 226, 231],
+    "duplicates": [24, 29, 89, 199, 286, 317, 342]
+  }
+}
